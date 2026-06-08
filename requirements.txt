@@ -19,3 +19,7 @@ groq>=0.4.0
 # Para variables de entorno
 python-dotenv>=1.0.0
 
+# Para Google Sheets API (benchmark)
+gspread>=6.0.0
+google-auth>=2.28.0
+

@@ -50,3 +50,10 @@ resenias/
 
 # Documentación o archivos de troubleshooting específicos que no son parte del core del repo
 FIX_PLOTLY_ERROR.md
+
+# Outputs del benchmark
+benchmark_*.xlsx
+test_api.py
+
+# Credenciales Google
+credentials.json
